@@ -1,0 +1,36 @@
+{
+  "name": "meeting-prep",
+  "version": "1.0.0",
+  "description": "CLI tool that generates intelligent meeting briefings from Google Calendar, Gmail, and local notes",
+  "main": "dist/index.js",
+  "bin": {
+    "meeting-prep": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "meeting",
+    "briefing",
+    "calendar",
+    "gmail",
+    "productivity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "googleapis": "^144.0.0",
+    "date-fns": "^3.6.0",
+    "fuse.js": "^7.0.0",
+    "chalk": "^4.1.2",
+    "glob": "^10.3.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}

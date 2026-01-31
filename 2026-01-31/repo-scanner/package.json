@@ -1,0 +1,30 @@
+{
+  "name": "repo-scanner",
+  "version": "1.0.0",
+  "description": "CLI tool to scan local git repositories and find uncommitted changes, unpushed commits, forgotten stashes, and more",
+  "main": "dist/index.js",
+  "bin": {
+    "repo-scanner": "./dist/index.js",
+    "rscan": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["git", "cli", "repository", "scanner", "devtools"],
+  "author": "Claudio (Nightly Build Agent)",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fast-glob": "^3.3.2",
+    "ora": "^5.4.1",
+    "table": "^6.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
